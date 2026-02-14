@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <main class="go">
+        <header class="go__header">
+            <div class="go__brand">
+                <span class="go__badge">Pokedex</span>
+                <h1 class="go__title">Pokemon Go</h1>
+            </div>
+            <div class="go__signal" aria-hidden="true"></div>
+        </header>
+
+        <section class="go-card">
+            <div class="go-card__image" aria-live="polite">
+                <img id="pokemon-image" src="" alt="" />
+            </div>
+
+            <div class="go-card__info">
+                <h2 id="pokemon-name" class="go-card__name">---</h2>
+                <span class="go-card__type">Tipo: <strong id="pokemon-type">---</strong></span>
+            </div>
+
+            <div class="stats">
+                <h3 class="stats__title">Stats</h3>
+                <ul class="stats__list">
+                    <li class="stats__item">
+                        <span class="stats__label">HP</span>
+                        <div class="stats__bar">
+                            <span class="stats__fill" data-stat="hp"></span>
+                        </div>
+                        <span class="stats__value" data-stat-value="hp">0</span>
+                    </li>
+                    <li class="stats__item">
+                        <span class="stats__label">Attack</span>
+                        <div class="stats__bar">
+                            <span class="stats__fill" data-stat="attack"></span>
+                        </div>
+                        <span class="stats__value" data-stat-value="attack">0</span>
+                    </li>
+                    <li class="stats__item">
+                        <span class="stats__label">Defense</span>
+                        <div class="stats__bar">
+                            <span class="stats__fill" data-stat="defense"></span>
+                        </div>
+                        <span class="stats__value" data-stat-value="defense">0</span>
+                    </li>
+                    <li class="stats__item">
+                        <span class="stats__label">Sp. Atk</span>
+                        <div class="stats__bar">
+                            <span class="stats__fill" data-stat="special-attack"></span>
+                        </div>
+                        <span class="stats__value" data-stat-value="special-attack">0</span>
+                    </li>
+                    <li class="stats__item">
+                        <span class="stats__label">Sp. Def</span>
+                        <div class="stats__bar">
+                            <span class="stats__fill" data-stat="special-defense"></span>
+                        </div>
+                        <span class="stats__value" data-stat-value="special-defense">0</span>
+                    </li>
+                    <li class="stats__item">
+                        <span class="stats__label">Speed</span>
+                        <div class="stats__bar">
+                            <span class="stats__fill" data-stat="speed"></span>
+                        </div>
+                        <span class="stats__value" data-stat-value="speed">0</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <nav class="controls" aria-label="Navegacion de Pokemon">
+            <button id="prev-button" class="controls__button" type="button">Anterior</button>
+            <button id="random-button" class="controls__button controls__button--accent" type="button">Random</button>
+            <button id="next-button" class="controls__button" type="button">Siguiente</button>
+        </nav>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
